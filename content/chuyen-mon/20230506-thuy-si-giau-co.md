@@ -3,7 +3,7 @@ title: "Làm thế nào nước Thụy Sĩ trở nên giàu có?"
 summary: "Mô tả ngắn hiển thị trong danh sách bài viết chuyên môn."
 image: "../images/categories/giao-duc-nghien-cuu.svg"
 author: "How did the Swiss become so rich?"
-sourceUrl: "SRF"
+sourceUrl: "https://a-vies.github.io/chuyen-mon/"
 sourceLabel: "SRF"
 ---
 
