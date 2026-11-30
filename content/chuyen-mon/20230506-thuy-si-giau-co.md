@@ -1,10 +1,10 @@
 ---
 title: "Làm thế nào nước Thụy Sĩ trở nên giàu có?"
 summary: "Mô tả ngắn hiển thị trong danh sách bài viết chuyên môn."
-image: "images/categories/giao-duc-nghien-cuu.svg"
-author: "Tên tác giả"
-sourceUrl: "https://example.org/bai-viet"
-sourceLabel: "Nguồn tham khảo"
+image: "/images/categories/giao-duc-nghien-cuu.svg"
+author: "How did the Swiss become so rich?"
+sourceUrl: "SRF"
+sourceLabel: "SRF"
 ---
 
 Thỉnh thoảng tôi có nhận được câu hỏi này từ mọi người nhưng cũng chỉ có thể trả lời qua được vài ý. Gần đây có một phóng sự của đài SRF bản tiếng Anh là “How did the Swiss become so rich?” khá hay nên mình tóm lược qua bài viết này.
