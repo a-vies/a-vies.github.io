@@ -1,6 +1,6 @@
 ---
 title: "Làm thế nào nước Thụy Sĩ trở nên giàu có?"
-summary: "Mô tả ngắn hiển thị trong danh sách bài viết chuyên môn."
+summary: "Vị trí địa lý, Sự sáng tạo, Thu hút nhân tài, Chút may mắn, Những quyết định chính trị thông minh..."
 image: "../images/categories/giao-duc-nghien-cuu.svg"
 author: "How did the Swiss become so rich?"
 sourceUrl: "https://a-vies.github.io/chuyen-mon/"
