@@ -1,7 +1,7 @@
 ---
 title: "Dữ liệu địa điểm: kinh nghiệm từ Thụy Sĩ và gợi mở cho Việt Nam"
 summary: "TS Lưu Vĩnh Toàn chia sẻ về chuẩn hóa và kết nối dữ liệu địa chỉ tại Thụy Sĩ, cùng tiềm năng ứng dụng trong kinh tế số."
-image: "../images/categories/khoa-hoc-cong-nghe.svg"
+image: "images/du-lieu-dia-diem.jpg"
 sourceUrl: "https://hanoimoi.vn/du-lieu-dia-diem-kinh-nghiem-quoc-te-va-bai-hoc-cho-viet-nam-1215900.html"
 sourceLabel: "Báo Hà Nội Mới"
 ---
