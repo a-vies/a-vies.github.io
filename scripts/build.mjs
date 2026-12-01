@@ -8,6 +8,7 @@ for (const path of ["index.html", "about.html", "privacy.html", "imprint.html", 
   await cp(path, `dist/${path}`);
 }
 await cp("images", "dist/images", { recursive: true });
+await cp("useful4vn", "dist/useful4vn", { recursive: true });
 await mkdir("dist/logo", { recursive: true });
 await cp("logo/avies-logo-small.png", "dist/logo/avies-logo-small.png");
 
